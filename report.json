@@ -1,0 +1,115 @@
+{
+  "session_id": "20260116_021916",
+  "timestamp": null,
+  "game_name": "Brawl Stars",
+  "game_package": "com.supercell.brawlstars",
+  "duration_seconds": 39,
+  "total_frames": 39,
+  "clips_analyzed": 2,
+  "clips": [
+    {
+      "clip_number": 1,
+      "start_time": 1,
+      "end_time": 10,
+      "video_path": "clips/original/clip_001.mp4",
+      "type": "OFFENSIVE",
+      "situation": "Nita at full health (8400 HP), 3 ammo, no Super, next to a contested power cube box.",
+      "good_play": "None",
+      "mistake": "Nita was too slow in breaking the power cube box, allowing an enemy to steal it and gain an early advantage. She should have focused fire more efficiently or anticipated the enemy's approach.",
+      "threat": "Enemy brawler (Bot 1) at 1 o'clock, just gained a power cube.",
+      "tip": "Break power cube boxes faster - secure early power cubes to gain a stat advantage!"
+    },
+    {
+      "clip_number": 4,
+      "start_time": 31,
+      "end_time": 39,
+      "video_path": "clips/original/clip_002.mp4",
+      "type": "POSITIONING",
+      "situation": "Nita at 3600 HP with 3 power cubes and Super charged. Enemy Bull at 5440 HP with 9 power cubes and Super charged. Final 2 brawlers.",
+      "good_play": "Nita used her Super effectively to counter the Bull's aggressive push and secure the elimination.",
+      "mistake": "Nita remained in the Bull's Super range despite his visible Super charge and cube advantage. She should have positioned behind cover or maintained further distance.",
+      "threat": "High threat from the 9-cube Bull with a charged Super, pushing directly towards Nita.",
+      "tip": "Maintain maximum range from the enemy Bull - he has a charged Super and a 6-cube advantage!"
+    }
+  ],
+  "live_tips": [
+    {
+      "timestamp": 11,
+      "range": "11s - 15s",
+      "tip": "Retreat to the left wall - you have 5200 HP left!",
+      "screenshots": [
+        "screenshots/original/live_03/frame_01.png",
+        "screenshots/original/live_03/frame_02.png",
+        "screenshots/original/live_03/frame_03.png"
+      ]
+    },
+    {
+      "timestamp": 21,
+      "range": "21s - 25s",
+      "tip": "Push the low-HP enemy Bot 3 - he's reloading with 0 ammo!",
+      "screenshots": [
+        "screenshots/original/live_05/frame_01.png",
+        "screenshots/original/live_05/frame_02.png",
+        "screenshots/original/live_05/frame_03.png"
+      ]
+    },
+    {
+      "timestamp": 26,
+      "range": "26s - 30s",
+      "tip": "Save Super for Bot 9's push - he's at 80% charge!",
+      "screenshots": [
+        "screenshots/original/live_06/frame_01.png",
+        "screenshots/original/live_06/frame_02.png",
+        "screenshots/original/live_06/frame_03.png"
+      ]
+    },
+    {
+      "timestamp": 31,
+      "range": "31s - 35s",
+      "tip": "Use your Super NOW - burst down that Bot 1!",
+      "screenshots": [
+        "screenshots/original/live_07/frame_01.png",
+        "screenshots/original/live_07/frame_02.png",
+        "screenshots/original/live_07/frame_03.png"
+      ]
+    }
+  ],
+  "final_analysis": {
+    "grade": "B",
+    "grade_reason": "Achieved victory, which is the main goal. However, significant mistakes were made in the early game with slow resource collection and poor positioning that could have led to a loss against tougher opponents. The win was secured through good Super usage in the late game.",
+    "match_result": "Win - Rank 1",
+    "primary_focus": "Early game efficiency and safety.",
+    "timeline": {
+      "early": "The match started with inefficiently breaking the first power cube box, securing it slowly. The player then took unnecessary damage from an enemy Fang due to poor positioning.",
+      "mid": "The player recovered, collected more power cubes, and successfully eliminated a Bibi by using their Super to apply pressure, eventually reaching the final two.",
+      "late": "In the final showdown against a Buzz, the player correctly used their Super to create a 2v1 advantage, overwhelming the final opponent to secure the Rank 1 victory."
+    },
+    "good_plays": [
+      "0:24 - Effectively used the Super (Bruce the bear) to zone and pressure the enemy Bibi, leading to an elimination.",
+      "0:33 - Summoned the bear in the final showdown against Buzz, creating a 2v1 situation that guaranteed the win."
+    ],
+    "mistakes": [
+      "0:05-0:09 - Breaking the initial power cube box was too slow. You should use all three ammo slots immediately to secure the cube quickly and avoid it being contested.",
+      "0:14-0:15 - Took significant avoidable damage from a Fang by staying in the open. You should have used the nearby walls for cover while trading shots."
+    ],
+    "missed_opportunities": [
+      "0:03-0:10 - Missed the chance to gain an early and safe power cube advantage by not attacking the box with maximum speed. This left you vulnerable and delayed your power progression."
+    ],
+    "next_match_tips": [
+      "At the start of the match, immediately use all three of your attacks on the nearest power cube box to secure it as fast as possible.",
+      "Always be aware of your positioning relative to cover. Use walls to peek and shoot, minimizing the damage you take in return.",
+      "In the final 1v1, don't hesitate to use your Super. Creating a 2v1 with your bear puts immense pressure on the opponent and is often the key to winning."
+    ]
+  },
+  "video_path": "full_match.mp4",
+  "config": {
+    "live_enabled": true,
+    "live_model": "gemini-2.0-flash",
+    "live_interval": 5,
+    "deep_enabled": true,
+    "deep_model": "gemini-2.5-flash",
+    "deep_mode": "video_inline",
+    "deep_interval": 10,
+    "final_model": "gemini-2.5-pro"
+  }
+}

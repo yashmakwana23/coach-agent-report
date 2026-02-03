@@ -1,0 +1,69 @@
+Match Coach Session: 20260116_021916
+Started: 2026-01-16 02:19:16
+============================================================
+
+[02:19:16] Initializing Match Coach...
+[02:19:18]   Live model: gemini-2.0-flash (every 5s, chat mode)
+[02:19:19]   Deep model: gemini-2.5-flash (every 10s)
+[02:19:21]   Final model: gemini-2.5-pro
+[02:19:21] Using existing BluestacksAgent
+[02:19:21] Verifying BlueStacks connection...
+[02:19:25] [OK] BlueStacks verified
+[02:19:25] Ready! Session: 20260116_021916
+[02:19:25] Live processor started
+[02:19:25] Deep processor started
+[02:19:25] Capture started!
+[02:19:33] [LIVE #1] (no tip - routine gameplay)
+[02:19:39] 
+[DEEP] Clip #1 queued
+[02:19:39] 
+[DEEP] Analyzing clip #1
+[02:19:40]   [VIDEO] Compressed: 1600x900 -> 800x450
+[02:19:41]   [VIDEO] Original: 1731KB, Compressed: 374KB (78% smaller)
+[02:19:43] [LIVE #2] (no tip - routine gameplay)
+[02:19:49] [LIVE #3] Retreat to the left wall - you have 5200 HP left!
+[02:19:54] 
+[DEEP] Clip #2 queued
+[02:19:54] [DEEP] Clip #1 complete!
+[02:19:54] 
+[DEEP] Analyzing clip #2
+[02:19:55]   [VIDEO] Compressed: 1600x900 -> 800x450
+[02:19:56]   [VIDEO] Original: 1485KB, Compressed: 272KB (82% smaller)
+[02:19:58] [LIVE #4] (no tip - routine gameplay)
+[02:20:04] [LIVE #5] Push the low-HP enemy Bot 3 - he's reloading with 0 ammo!
+[02:20:09] 
+[DEEP] Clip #3 queued
+[02:20:12] [LIVE #6] Save Super for Bot 9's push - he's at 80% charge!
+[02:20:12] JSON parse warning: Unterminated string starting at: line 10 column 19 (char 1091)
+[02:20:12] Could not parse JSON response
+[02:20:12] 
+[DEEP] Analyzing clip #3
+[02:20:13]   [VIDEO] Compressed: 1600x900 -> 800x450
+[02:20:14]   [VIDEO] Original: 1539KB, Compressed: 353KB (77% smaller)
+[02:20:19] [LIVE #7] Use your Super NOW - burst down that Bot 1!
+[02:20:22] Capture stopped. Frames: 39
+[02:20:22] Processing: live=0, deep=1
+[02:20:29] JSON parse warning: Unterminated string starting at: line 7 column 13 (char 669)
+[02:20:29] Could not parse JSON response
+[02:20:29] 
+[DEEP] Analyzing clip #4
+[02:20:30]   [VIDEO] Compressed: 1600x900 -> 800x450
+[02:20:30]   [VIDEO] Original: 1051KB, Compressed: 254KB (76% smaller)
+[02:20:44] [DEEP] Clip #4 complete!
+[02:20:44] 
+Creating full video (39 frames)...
+[02:20:46] Video saved: c:\Users\ASUS\Downloads\agent-sdk\Gaming Buddy AI\python\game_agents\output\coach\session_20260116_021916\full_match.mp4
+[02:20:46] 
+FINAL MATCH ANALYSIS
+[02:20:51] Capture stopped. Frames: 39
+[02:20:51] 
+Creating full video (39 frames)...
+[02:20:53] Video saved: c:\Users\ASUS\Downloads\agent-sdk\Gaming Buddy AI\python\game_agents\output\coach\session_20260116_021916\full_match.mp4
+[02:20:53] 
+FINAL MATCH ANALYSIS
+[02:21:25] Grade: B
+[02:21:25] Reports saved:
+[02:21:25]   JSON: c:\Users\ASUS\Downloads\agent-sdk\Gaming Buddy AI\python\game_agents\output\coach\session_20260116_021916\report.json
+[02:21:25]   HTML: c:\Users\ASUS\Downloads\agent-sdk\Gaming Buddy AI\python\game_agents\output\coach\session_20260116_021916\report.html
+[02:21:25] 
+Open report.html in browser to view!

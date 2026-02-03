@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Match Report</title>
+    <link rel="stylesheet" href="report.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Grade Hero -->
+        <div class="grade-hero">
+            <div class="game-name" id="game-name">Loading...</div>
+            <div class="grade-letter" id="grade-letter">?</div>
+            <div class="grade-reason" id="grade-reason"></div>
+            <div class="result-line" id="result-line"></div>
+        </div>
+
+        <!-- Quick Stats -->
+        <div class="quick-stats">
+            <div class="quick-stat">
+                <div class="quick-stat-value" id="duration">--</div>
+                <div class="quick-stat-label">Duration</div>
+            </div>
+            <div class="quick-stat">
+                <div class="quick-stat-value" id="frames-count">--</div>
+                <div class="quick-stat-label">Frames</div>
+            </div>
+            <div class="quick-stat">
+                <div class="quick-stat-value" id="live-tips-count">--</div>
+                <div class="quick-stat-label">Live Tips</div>
+            </div>
+            <div class="quick-stat">
+                <div class="quick-stat-value" id="deep-clips-count">--</div>
+                <div class="quick-stat-label">Deep Clips</div>
+            </div>
+        </div>
+
+        <!-- Tabs Navigation -->
+        <div class="tabs">
+            <button class="tab-btn active" onclick="showTab('summary')">Summary</button>
+            <button class="tab-btn" onclick="showTab('live')" id="live-tab-btn">Live Tips (0)</button>
+            <button class="tab-btn" onclick="showTab('deep')" id="deep-tab-btn">Deep Analysis (0)</button>
+            <button class="tab-btn" onclick="showTab('video')">Video</button>
+        </div>
+
+        <!-- Tab 1: Summary (Default) -->
+        <div id="summary-tab" class="tab-content active">
+            <!-- Focus Card -->
+            <div class="focus-card">
+                <h3>Your Focus for Next Match</h3>
+                <p id="focus-text">Loading...</p>
+            </div>
+
+            <!-- Timeline -->
+            <div class="timeline-section">
+                <h3>Match Timeline</h3>
+                <div class="timeline-phases">
+                    <div class="timeline-phase early">
+                        <div class="timeline-phase-label">Early Game</div>
+                        <div class="timeline-phase-content" id="timeline-early">-</div>
+                    </div>
+                    <div class="timeline-phase mid">
+                        <div class="timeline-phase-label">Mid Game</div>
+                        <div class="timeline-phase-content" id="timeline-mid">-</div>
+                    </div>
+                    <div class="timeline-phase late">
+                        <div class="timeline-phase-label">Late Game</div>
+                        <div class="timeline-phase-content" id="timeline-late">-</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Best/Worst Plays -->
+            <div class="plays-grid">
+                <div class="plays-section good">
+                    <h3>Best Plays</h3>
+                    <div id="best-plays"></div>
+                </div>
+                <div class="plays-section bad">
+                    <h3>Critical Mistakes</h3>
+                    <div id="mistakes"></div>
+                </div>
+            </div>
+
+            <!-- Missed Opportunities -->
+            <div class="missed-section">
+                <h3>Missed Opportunities</h3>
+                <div id="missed-opportunities"></div>
+            </div>
+
+            <!-- Next Match Tips -->
+            <div class="tips-section">
+                <h3>Tips for Next Match</h3>
+                <div id="next-tips"></div>
+            </div>
+        </div>
+
+        <!-- Tab 2: Live Tips (5s quick analysis) -->
+        <div id="live-tab" class="tab-content">
+            <div class="config-info">
+                <div class="config-item">
+                    <span class="config-label">Model:</span>
+                    <span class="config-value" id="live-model">gemini-2.0-flash</span>
+                </div>
+                <div class="config-item">
+                    <span class="config-label">Interval:</span>
+                    <span class="config-value" id="live-interval">5s</span>
+                </div>
+            </div>
+            <div class="live-timeline" id="live-timeline"></div>
+        </div>
+
+        <!-- Tab 3: Deep Analysis (10s detailed analysis) -->
+        <div id="deep-tab" class="tab-content">
+            <div class="config-info">
+                <div class="config-item">
+                    <span class="config-label">Model:</span>
+                    <span class="config-value" id="deep-model">gemini-2.5-flash</span>
+                </div>
+                <div class="config-item">
+                    <span class="config-label">Mode:</span>
+                    <span class="config-value" id="deep-mode">video_inline</span>
+                </div>
+                <div class="config-item">
+                    <span class="config-label">Interval:</span>
+                    <span class="config-value" id="deep-interval">10s</span>
+                </div>
+            </div>
+            <div class="deep-grid" id="deep-grid"></div>
+        </div>
+
+        <!-- Tab 4: Full Match Video -->
+        <div id="video-tab" class="tab-content">
+            <div class="video-section">
+                <h3>Full Match Recording</h3>
+                <video id="full-video" controls>
+                    <source src="full_match.mp4" type="video/mp4">
+                </video>
+                <div class="video-note">1 frame = 1 second (real-time playback)</div>
+            </div>
+        </div>
+
+        <div class="footer" id="footer">
+            Match Coach Report
+        </div>
+    </div>
+
+    <script src="report.js"></script>
+</body>
+</html>
